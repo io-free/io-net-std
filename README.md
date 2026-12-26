@@ -2,7 +2,7 @@
 
 Blocking std host of the io-net requests
 
-A protocol written on [io-net](https://github.com/pimalaya/io-net) opens no socket: its [io-free](https://github.com/pimalaya/io-free) coroutines ask to connect, read, write, secure a stream with TLS and close, and the application's catalogue answers. This crate is that answer on std's blocking sockets: the net module an application names in its `app!`, built from the network settings it projects its configuration onto. It is also where the TLS provider and the proxies are configured: libraries on io-net declare neither.
+A protocol written on [io-net](https://github.com/io-free/io-net) opens no socket: its [io-free](https://github.com/io-free/io-free) coroutines ask to connect, read, write, secure a stream with TLS and close, and the application's catalogue answers. This crate is that answer on std's blocking sockets: the net module an application names in its `app!`, built from the network settings it projects its configuration onto. It is also where the TLS provider and the proxies are configured: libraries on io-net declare neither.
 
 ```rust,ignore
 use std::sync::Arc;

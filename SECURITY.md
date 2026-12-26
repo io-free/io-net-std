@@ -8,4 +8,4 @@
 
 ## Reporting a Vulnerability
 
-https://github.com/pimalaya/io-net-std/issues
+https://github.com/io-free/io-net-std/issues
